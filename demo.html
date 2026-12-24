@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo | FinSathi</title>
+<meta name="description" content="Run the FinSathi simulation. Pick a fictional customer and watch three agents process an account event and deliver a message in Hindi, English or Tamil.">
+<meta name="theme-color" content="#0e2238">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinSathi">
+<meta property="og:title" content="Demo | FinSathi">
+<meta property="og:description" content="Run the FinSathi simulation. Pick a fictional customer and watch three agents process an account event and deliver a message in Hindi, English or Tamil.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar">
+<a class="logo" href="/" aria-label="FinSathi, go to the home page"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="7" fill="#0E2238"/><path d="M10 8h13v3.6H14.2v3.2h7.2v3.6h-7.2V24H10z" fill="#E0A537"/></svg><span>FinSathi</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="label">Menu</span></button>
+<nav id="site-nav" class="nav" aria-label="Main">
+<ul><li><a href="/">Home</a></li><li><a href="/#how">How it works</a></li><li><a href="/demo" aria-current="page">Demo</a></li><li><a href="/contact">Contact</a></li></ul>
+</nav>
+</div>
+</header>
+<main id="main">
+
+<section class="page-head wrap">
+<h1>Try the demo</h1>
+<p class="lede">Choose a customer. FinSathi processes a sample account event and shows the message that customer would receive. Everything on this page is simulated with fictional data. No real accounts or transactions are involved.</p>
+</section>
+<div class="wrap demo">
+<noscript><div class="notice"><p>The demo needs JavaScript. Please enable it in your browser to run the simulation.</p></div></noscript>
+<div class="profiles" role="group" aria-label="Choose a sample customer">
+<button class="profile" type="button" data-profile="ravi" aria-pressed="true"><strong>Ravi Kumar</strong><span class="where">Varanasi, Hindi</span><span class="event">Salary credited</span></button>
+<button class="profile" type="button" data-profile="priya" aria-pressed="false"><strong>Priya Sharma</strong><span class="where">Pune, English</span><span class="event">Large purchase</span></button>
+<button class="profile" type="button" data-profile="mohan" aria-pressed="false"><strong>Mohan Das</strong><span class="where">Chennai, Tamil</span><span class="event">Low balance</span></button>
+</div>
+<div class="demo-grid">
+<section aria-labelledby="pipe-h">
+<h2 id="pipe-h">Agent pipeline</h2>
+<ol class="pipeline" id="pipeline"></ol>
+</section>
+<section aria-labelledby="chat-h">
+<h2 id="chat-h">Message to the customer</h2>
+<div class="chat">
+<div class="chat-head"><strong>FinSathi</strong><span>Simulated chat</span></div>
+<div class="chat-body" id="chat" aria-live="polite"></div>
+<div class="actions" id="actions"></div>
+</div>
+<div class="demo-foot" id="demo-foot" hidden>
+<p class="caption">End of simulation. In a real deployment, each action would need the customer's own authentication before it takes effect.</p>
+<button class="btn secondary" type="button" id="replay">Replay this scenario</button>
+</div>
+</section>
+</div>
+</div>
+
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div class="foot-grid">
+<div>
+<a class="logo" href="/" aria-label="FinSathi, go to the home page"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="7" fill="#0E2238"/><path d="M10 8h13v3.6H14.2v3.2h7.2v3.6h-7.2V24H10z" fill="#E0A537"/></svg><span>FinSathi</span></a>
+<p>A concept for proactive, multilingual banking support, built for the SBI Hackathon at GFF 2026. FinSathi is not an official product of State Bank of India and is not affiliated with it.</p>
+</div>
+<div>
+<h2>Explore</h2>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/#how">How it works</a></li>
+<li><a href="/demo">Demo</a></li>
+<li><a href="/contact">Contact</a></li>
+</ul>
+</div>
+<div>
+<h2>Legal</h2>
+<ul>
+<li><a href="/privacy">Privacy policy</a></li>
+<li><a href="/terms">Terms and conditions</a></li>
+</ul>
+</div>
+</div>
+<p class="copyright">&copy; <span id="year">2026</span> FinSathi. All rights reserved.</p>
+</div>
+</footer>
+<script src="/js/main.js" defer></script>
+<script src="/js/demo.js" defer></script>
+</body>
+</html>

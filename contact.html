@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | FinSathi</title>
+<meta name="description" content="Send a message to the FinSathi team with questions about the prototype or the demo.">
+<meta name="theme-color" content="#0e2238">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinSathi">
+<meta property="og:title" content="Contact | FinSathi">
+<meta property="og:description" content="Send a message to the FinSathi team with questions about the prototype or the demo.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar">
+<a class="logo" href="/" aria-label="FinSathi, go to the home page"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="7" fill="#0E2238"/><path d="M10 8h13v3.6H14.2v3.2h7.2v3.6h-7.2V24H10z" fill="#E0A537"/></svg><span>FinSathi</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="label">Menu</span></button>
+<nav id="site-nav" class="nav" aria-label="Main">
+<ul><li><a href="/">Home</a></li><li><a href="/#how">How it works</a></li><li><a href="/demo">Demo</a></li><li><a href="/contact" aria-current="page">Contact</a></li></ul>
+</nav>
+</div>
+</header>
+<main id="main">
+
+<section class="page-head wrap">
+<h1>Contact</h1>
+<p class="lede">Questions about the prototype, the demo or how it could work for a bank? Send us a message.</p>
+</section>
+<div class="wrap form-grid">
+<form id="contact-form" novalidate>
+<div class="field">
+<label for="name">Your name</label>
+<input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+<div class="field-error" id="name-error"></div>
+</div>
+<div class="field">
+<label for="email">Email address</label>
+<input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+<div class="field-error" id="email-error"></div>
+</div>
+<div class="field">
+<label for="message">Message</label>
+<textarea id="message" name="message" required aria-describedby="message-error"></textarea>
+<div class="field-error" id="message-error"></div>
+</div>
+<div class="hp" aria-hidden="true">
+<label for="company">Leave this field empty</label>
+<input type="text" id="company" name="company" tabindex="-1" autocomplete="off">
+</div>
+<button class="btn" type="submit">Send message</button>
+<div id="form-status" class="status" hidden></div>
+</form>
+<aside class="side-box">
+<h2>Before you write</h2>
+<ul>
+<li>We use your name and email only to reply to you.</li>
+<li>Please do not send account numbers, card numbers or passwords. FinSathi is a prototype and never needs them.</li>
+<li>Read how we handle messages in the <a href="/privacy">privacy policy</a>.</li>
+</ul>
+</aside>
+</div>
+
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div class="foot-grid">
+<div>
+<a class="logo" href="/" aria-label="FinSathi, go to the home page"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="7" fill="#0E2238"/><path d="M10 8h13v3.6H14.2v3.2h7.2v3.6h-7.2V24H10z" fill="#E0A537"/></svg><span>FinSathi</span></a>
+<p>A concept for proactive, multilingual banking support, built for the SBI Hackathon at GFF 2026. FinSathi is not an official product of State Bank of India and is not affiliated with it.</p>
+</div>
+<div>
+<h2>Explore</h2>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/#how">How it works</a></li>
+<li><a href="/demo">Demo</a></li>
+<li><a href="/contact">Contact</a></li>
+</ul>
+</div>
+<div>
+<h2>Legal</h2>
+<ul>
+<li><a href="/privacy">Privacy policy</a></li>
+<li><a href="/terms">Terms and conditions</a></li>
+</ul>
+</div>
+</div>
+<p class="copyright">&copy; <span id="year">2026</span> FinSathi. All rights reserved.</p>
+</div>
+</footer>
+<script src="/js/main.js" defer></script>
+<script src="/js/contact.js" defer></script>
+</body>
+</html>
