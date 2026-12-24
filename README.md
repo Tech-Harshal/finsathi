@@ -12,6 +12,8 @@
 
 **FinSathi** is a proactive, multi-agent AI banking assistant that reaches SBI customers through the channels they already use — WhatsApp, YONO, SMS — at exactly the right moment, in their own language.
 
+- https://finsathi-harshal-glitchs-projects.vercel.app/
+
 Unlike a chatbot that waits for users to ask, FinSathi **acts first**:
 - Detects a financial event (salary credit, large purchase, low balance)
 - Runs it through 3 specialised AI agents
